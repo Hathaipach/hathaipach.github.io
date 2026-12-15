@@ -266,6 +266,24 @@ footer a:not(.nav-link) {
   }
 }
 
+#portfolio .marker {
+  display: inline-block;
+}
+
+#portfolio .marker-center::after {
+  position: static;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Portfolio description */
+#portfolio .portfolio-description {
+    max-width: 850px;
+    margin: 24px auto 32px;
+    line-height: 1.7;
+    text-align: center;
+}
+
 .entry-title a {
   text-decoration: none;
 }
